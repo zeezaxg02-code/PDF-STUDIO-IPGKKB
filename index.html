@@ -4,7 +4,7 @@
 <title>PDF Studio IPGKKB</title>
 <meta name="claude:search" content="PDF Studio IPGKKB, studio alat PDF dalam Bahasa Melayu dan Inggeris: gabung, pisah, mampat, tandatangan, kunci dan buka kunci, tukar gambar, putar, susun halaman, nombor dan tera air. Fail diproses dalam pelayar.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@500;800&family=JetBrains+Mono:wght@700&display=swap">
 <style>
 /* Susun atur: bar jenama, hero dengan carian, penapis kategori, grid alat, meja kerja berpanel */
 :root{--bg:#f3f5f4;--card:#fff;--fg:#10201f;--mut:#566a69;--line:#d5dfdd;--acc:#076a64;--soft:#e3f0ee;--on:#fff;--gold:#a9791c;--bad:#a92c22;--hero:#083b38;--heroFg:#f4fbf9;--shadow:0 10px 28px rgba(8,59,56,.10);
@@ -108,12 +108,48 @@ input[type=color]{width:52px;height:36px;padding:2px}
 #xlayer{position:absolute;inset:0}#xlayer[hidden],#xbox[hidden]{display:none!important}
 #xlayer .xp{position:absolute;padding:0;margin:0;min-width:0;background:transparent;border:1px dashed rgba(7,106,100,.55);border-radius:2px;cursor:text}
 #xlayer .xp:hover,#xlayer .xp:focus-visible{background:rgba(7,106,100,.14)}#xlayer .xp.done{border:2px solid var(--gold)}
+/* v2.1: nama institut di bawah tajuk utama */
+.brand>span{min-width:0}.brand .inst{display:block;font:700 clamp(11.5px,2.7vw,20px)/1.25 var(--d);color:var(--fg);margin-bottom:2px}
+/* v2.3: bingkai hak cipta 3D, separuh saiz, ikut mod cerah/gelap */
+footer.sig{--s1:#fff;--s2:#e3f0ee;--edge:#c9a24e;--side:#a8863c;--sh:rgba(8,59,56,.20);--hi:rgba(255,255,255,.95);--nm:#10201f;--g1:#8a6010;--tx:#4f6362;
+margin:30px auto 10px;max-width:380px;padding:10px 12px 9px;text-align:center;border-radius:13px;color:var(--tx);background:linear-gradient(180deg,var(--s1),var(--s2));border:1px solid var(--edge);
+box-shadow:inset 0 1px 0 var(--hi),inset 0 -2px 4px rgba(0,0,0,.08),0 3px 0 var(--side),0 7px 12px var(--sh);font:500 9px/1.35 "Plus Jakarta Sans",var(--b)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) footer.sig{--s1:#153432;--s2:#0b2422;--edge:#8d7033;--side:#4f3d17;--sh:rgba(0,0,0,.55);--hi:rgba(255,255,255,.10);--nm:#f4fbf9;--g1:#e3b557;--tx:#a9c2bf}}
+:root[data-theme="dark"] footer.sig{--s1:#153432;--s2:#0b2422;--edge:#8d7033;--side:#4f3d17;--sh:rgba(0,0,0,.55);--hi:rgba(255,255,255,.10);--nm:#f4fbf9;--g1:#e3b557;--tx:#a9c2bf}
+footer.sig p{margin:0;display:flex;flex-wrap:wrap;gap:3px 11px;justify-content:center;align-items:center}
+footer.sig .nm{font-weight:800;font-size:11px;color:var(--nm)}footer.sig .nm i,footer.sig .nm em{font-style:normal;color:var(--g1)}footer.sig sup{font-size:.6em;color:var(--g1);margin-left:2px}
+footer.sig .dot{width:4px;height:4px;border-radius:50%;background:var(--edge)}
+footer.sig p.by{margin-top:5px;font:700 8.5px/1.4 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.05em;color:var(--g1)}
+/* v2.5: warna ceria dan premium */
+:root{--bg:#f0fbff;--card:#fff;--fg:#0c2740;--mut:#3d5873;--line:#bfe3ee;--acc:#00776d;--soft:#d6f8ef;--on:#fff;--gold:#a35f00;--bad:#b4231a;--heroFg:#fff;--shadow:0 10px 24px rgba(20,90,160,.16);--d3:#00776d;--d3s:#f5a300;--page:linear-gradient(160deg,#dcfbf1 0%,#e2f1ff 45%,#f3e8ff 75%,#fff1d6 100%)}
+footer.sig{--s1:#fff;--s2:#fff0c4;--edge:#f0a500;--side:#c47f00;--sh:rgba(196,127,0,.28);--hi:#fff;--nm:#0c2740;--g1:#8f5200;--tx:#3d5873}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10395a;--card:#19517a;--fg:#fff;--mut:#d3edfa;--line:#3f83ad;--acc:#4ff5da;--soft:#1f6590;--on:#032e29;--gold:#ffd54a;--bad:#ffc2ba;--heroFg:#fff;--shadow:0 12px 28px rgba(3,14,40,.42);--d3:#fff;--d3s:#12bfa6;--page:linear-gradient(160deg,#0c3f5e 0%,#12456f 45%,#35267a 100%)}:root:not([data-theme="light"]) footer.sig{--s1:#1f638c;--s2:#3b3183;--edge:#ffd54a;--side:#b07d12;--sh:rgba(3,14,40,.45);--hi:rgba(255,255,255,.28);--nm:#fff;--g1:#ffe07a;--tx:#e3f3ff}}
+:root[data-theme="dark"]{--bg:#10395a;--card:#19517a;--fg:#fff;--mut:#d3edfa;--line:#3f83ad;--acc:#4ff5da;--soft:#1f6590;--on:#032e29;--gold:#ffd54a;--bad:#ffc2ba;--heroFg:#fff;--shadow:0 12px 28px rgba(3,14,40,.42);--d3:#fff;--d3s:#12bfa6;--page:linear-gradient(160deg,#0c3f5e 0%,#12456f 45%,#35267a 100%)}
+:root[data-theme="dark"] footer.sig{--s1:#1f638c;--s2:#3b3183;--edge:#ffd54a;--side:#b07d12;--sh:rgba(3,14,40,.45);--hi:rgba(255,255,255,.28);--nm:#fff;--g1:#ffe07a;--tx:#e3f3ff}
+html{background:var(--bg)}
+body{background:var(--page) fixed;min-height:100vh}
+.hero{background:linear-gradient(120deg,#00796b 0%,#0569b5 52%,#6a35c9 100%);border-bottom:5px solid #ffc629;box-shadow:0 16px 34px rgba(5,105,181,.32),inset 0 1px 0 rgba(255,255,255,.3)}
+.hero p{opacity:1}
+.hero input{background:#fff;color:#0c2740;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.hero input::placeholder{color:#4a6580;opacity:1}
+.brand i{background:linear-gradient(135deg,#00897b,#5b3fd0);color:#fff;box-shadow:inset 0 -4px 0 #ffc629,0 4px 12px rgba(91,63,208,.35)}
+h3{display:flex;align-items:center;gap:9px}h3::before{content:"";width:7px;height:20px;border-radius:4px;background:linear-gradient(#ffb300,#ff4f81)}
+.bar nav button,.chips button{background:var(--card);box-shadow:0 2px 0 var(--line)}
+.chips button[aria-pressed=true],button.pri{background:linear-gradient(120deg,#00796b,#0569b5 60%,#5b3fd0);border-color:transparent;color:#fff;box-shadow:0 6px 16px rgba(5,105,181,.38)}
+.ico{--c1:#00897b;--c2:#00695c;background:linear-gradient(140deg,var(--c1),var(--c2));color:#fff;box-shadow:0 5px 11px -2px var(--c2),inset 0 1px 0 rgba(255,255,255,.35)}
+.tool{border-top:4px solid #00a892}
+.cell:nth-child(6n+2) .ico{--c1:#1e88e5;--c2:#1556b8}.cell:nth-child(6n+2) .tool{border-top-color:#2f9bff}
+.cell:nth-child(6n+3) .ico{--c1:#8e5cf0;--c2:#5b2fc4}.cell:nth-child(6n+3) .tool{border-top-color:#9b6bff}
+.cell:nth-child(6n+4) .ico{--c1:#ec407a;--c2:#b8155a}.cell:nth-child(6n+4) .tool{border-top-color:#ff5c93}
+.cell:nth-child(6n+5) .ico{--c1:#ef6c00;--c2:#c23f00}.cell:nth-child(6n+5) .tool{border-top-color:#ff8a1f}
+.cell:nth-child(6n) .ico{--c1:#43a047;--c2:#20722a}.cell:nth-child(6n) .tool{border-top-color:#4cc74f}
+.card{border-top:5px solid var(--acc)}
 </style>
 <div class="wrap">
-<header class="bar"><button class="brand" id="homeBtn"><i>PDF</i><span><b class="d3">PDF STUDIO IPGKKB</b><small>Versi 2.0</small></span></button>
+<header class="bar"><button class="brand" id="homeBtn"><i>PDF</i><span><b class="d3">PDF STUDIO IPGKKB</b><span class="inst">INSTITUT PENDIDIKAN GURU KAMPUS KOTA BHARU</span><small>Versi 2.5</small></span></button>
 <nav><button id="langBtn"></button><button id="themeBtn"></button><button id="aboutBtn"></button></nav></header>
 <main id="app"></main>
-<footer><b>By Kelas WSWS-AI IPGKKB</b><span class="mut" id="foot"></span></footer>
+<footer class="sig"><p><span class="nm">PDF<i>Studio</i> <em>AI</em><sup>™</sup></span><span class="dot" aria-hidden="true"></span><span class="cr">© 2026 Hak Cipta Terpelihara</span></p><p class="by">by Kelas WSWS-AI IPGKKB</p><span id="foot" hidden></span></footer>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/@cantoo/pdf-lib@2.11.1/dist/pdf-lib.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
@@ -161,7 +197,7 @@ const base=f=>f.name.replace(/\.[^.]+$/,"").replace(/[^\p{L}\p{N} ._-]+/gu,"-").
 const size=n=>n>1048576?(n/1048576).toFixed(2)+" MB":Math.ceil(n/1024)+" KB";
 const clear=()=>{const o=$("#out");if(o)o.innerHTML="";say("")};
 function anchorSave(name,blob){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000)}
-const blocked=()=>L("Jika fail tidak turun, paparan ini menyekat muat turun. Muat turun fail PDF-STUDIO-IPGKKB-v2.0.html daripada chat, buka terus dalam Chrome atau Edge, kemudian proses semula.","If nothing downloads, this view is blocking downloads. Download PDF-STUDIO-IPGKKB-v2.0.html from the chat, open it in Chrome or Edge, then run the tool again.");
+const blocked=()=>L("Jika fail tidak turun, paparan ini menyekat muat turun. Muat turun fail PDF-STUDIO-IPGKKB-v2.5.html daripada chat, buka terus dalam Chrome atau Edge, kemudian proses semula.","If nothing downloads, this view is blocking downloads. Download PDF-STUDIO-IPGKKB-v2.5.html from the chat, open it in Chrome or Edge, then run the tool again.");
 async function save(name,blob){
  if(window.claude){await claudeReady;
   if(downloads){try{await downloads.save({filename:name,data:blob});say(L("Siap: ","Saved: ")+name);return}
@@ -195,7 +231,7 @@ function home(){if(busy)return;tool=null;run++;
  grid()}
 function about(){if(busy)return;tool=null;run++;pending=[];
  app.innerHTML=`<div class="card"><h2>${L("Tentang dan privasi","About and privacy")}</h2>
- <p>${L("PDF Studio IPGKKB versi 2.0 ialah alat PDF untuk kegunaan pensyarah dan pelajar.","PDF Studio IPGKKB version 2.0 is a PDF toolkit for lecturers and students.")}</p>
+ <p>${L("PDF Studio IPGKKB versi 2.5 ialah alat PDF untuk kegunaan pensyarah dan pelajar.","PDF Studio IPGKKB version 2.5 is a PDF toolkit for lecturers and students.")}</p>
  <p>${L("Fail anda diproses dalam pelayar. App ini tidak menghantar kandungan fail ke mana-mana pelayan, kecuali jika anda memilih enjin Claude AI di claude.ai, atau menggunakan menu Translate pelayar. Kegemaran dan tetapan disimpan dalam pelayar ini sahaja.","Your files are processed in the browser. The app does not send file contents to any server, unless you choose the Claude AI engine on claude.ai or use the browser Translate menu. Favourites and settings stay in this browser.")}</p>
  <p>${L("Tandatangan di sini ialah imej pada halaman, bukan sijil digital.","A signature here is an image on the page, not a digital certificate.")}</p>
  <p><b>By Kelas WSWS-AI IPGKKB</b></p></div>`}
